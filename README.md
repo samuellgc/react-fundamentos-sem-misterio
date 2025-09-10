@@ -75,7 +75,7 @@ src/
 - Comparação React 15 vs 16+
 - Demonstrações interativas
 
-### 6. 🔧 Hooks *(Em desenvolvimento)*
+### 6. 🔧 Hooks
 - Página temporária com informações sobre desenvolvimento futuro
 - Conteúdo completo em breve
 
@@ -90,7 +90,6 @@ src/
 1. **Clone o projeto** (se aplicável)
 ```bash
 git clone <url-do-repositorio>
-cd react-workshop-iniciantes
 ```
 
 2. **Instale as dependências**
@@ -155,7 +154,7 @@ http://localhost:5173
 - ✅ Simulação do Virtual DOM
 - ✅ Visualização do algoritmo de Reconciliation
 - ✅ Seção completa sobre React Fiber com demonstrações interativas
-- 🚧 Seção de Hooks (temporariamente em desenvolvimento)
+- 🚧 Seção de Hooks 
 
 ## 📄 Licença
 
