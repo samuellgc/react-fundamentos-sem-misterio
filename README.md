@@ -1,69 +1,170 @@
-# React + TypeScript + Vite
+# 🧑‍💻 Workshop: React para Iniciantes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um projeto React completo com Vite e React Router DOM que ensina os fundamentos do React de forma prática e descomplicada.
 
-Currently, two official plugins are available:
+## 📋 Sobre o Projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Este workshop foi desenvolvido para apresentar os conceitos fundamentais do React através de exemplos práticos e demonstrações interativas. O projeto está organizado em seções que cobrem desde componentização básica até conceitos avançados como Virtual DOM, Reconciliation e Hooks.
 
-## Expanding the ESLint configuration
+## 🎯 Objetivos
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- ✅ Apresentar os fundamentos essenciais do React: componentização, props, estado e eventos
+- ✅ Explicar de forma simples como o Virtual DOM otimiza a atualização da interface
+- ✅ Mostrar como o React decide o que atualizar através do Reconciliation
+- ✅ Introduzir o React Fiber e suas melhorias de performance
+- ✅ Demonstrar erros e boas práticas com Hooks
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🚀 Tecnologias Utilizadas
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+- **React 19.1.0** - Biblioteca principal
+- **Vite 6.3.5** - Build tool e servidor de desenvolvimento
+- **React Router DOM 7.6.1** - Roteamento
+- **Tailwind CSS 4.1.7** - Estilização
+- **shadcn/ui** - Componentes de interface
+- **Lucide React** - Ícones
+- **Framer Motion** - Animações
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 📁 Estrutura do Projeto
+
+```
+src/
+├── components/
+│   ├── ui/              # Componentes shadcn/ui
+│   └── Layout.jsx       # Layout principal com navegação
+├── pages/
+│   ├── Home.jsx         # Página inicial
+│   ├── Componentizacao.jsx
+│   ├── EstadoEventos.jsx
+│   ├── VirtualDOM.jsx
+│   ├── Reconciliation.jsx
+│   └── Hooks.jsx        # (Em manutenção)
+├── App.jsx              # Configuração de rotas
+└── main.jsx             # Ponto de entrada
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🎓 Conteúdo do Workshop
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 1. 🧩 Componentização
+- O que são componentes
+- Props e reutilização
+- Estado local
+- Boas práticas
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 2. ⚡ Estado & Eventos
+- useState Hook
+- Manipulação de eventos
+- Formulários controlados
+- useEffect para efeitos colaterais
+
+### 3. 👁️ Virtual DOM
+- Conceito e funcionamento
+- Comparação DOM manual vs React
+- Algoritmo de Diff
+- Otimizações de performance
+
+### 4. 🔄 Reconciliation
+- Como o React decide o que atualizar
+- Importância das keys
+- Demonstrações práticas
+- Algoritmo interno
+
+### 5. 🧵 React Fiber
+- Nova arquitetura de reconciliação
+- Renderização interruptível e assíncrona
+- Sistema de prioridades
+- Comparação React 15 vs 16+
+- Demonstrações interativas
+
+### 6. 🔧 Hooks *(Em desenvolvimento)*
+- Página temporária com informações sobre desenvolvimento futuro
+- Conteúdo completo em breve
+
+## 🛠️ Como Executar
+
+### Pré-requisitos
+- Node.js (versão 18 ou superior)
+- npm ou pnpm
+
+### Instalação e Execução
+
+1. **Clone o projeto** (se aplicável)
+```bash
+git clone <url-do-repositorio>
+cd react-workshop-iniciantes
 ```
+
+2. **Instale as dependências**
+```bash
+npm install
+# ou
+pnpm install
+```
+
+3. **Execute o servidor de desenvolvimento**
+```bash
+npm run dev
+# ou
+pnpm run dev
+```
+
+4. **Acesse no navegador**
+```
+http://localhost:5173
+```
+
+## 📚 Metodologia
+
+- **Aulas expositivas curtas** com analogias visuais
+- **Demonstrações práticas** organizadas por rotas
+- **Exemplos progressivos** do DOM manual até Virtual DOM
+- **Material completo** para consulta e prática
+
+## 🎯 Público-alvo
+
+- Iniciantes em React que querem aprender de forma clara
+- Desenvolvedores que querem entender como o React funciona
+- Quem quer ir além do "copiar e colar código"
+
+## 🛠️ Pré-requisitos para Aprendizado
+
+- Conhecimentos básicos de JavaScript
+- Fundamentos de HTML/CSS
+- Vontade de aprender! 🚀
+
+## 📝 Scripts Disponíveis
+
+- `npm run dev` - Inicia servidor de desenvolvimento
+- `npm run build` - Gera build de produção
+- `npm run preview` - Visualiza build de produção
+- `npm run lint` - Executa linting do código
+
+## 🎨 Características do Design
+
+- **Layout responsivo** com Tailwind CSS
+- **Navegação lateral** com indicadores visuais
+- **Componentes interativos** para demonstrações
+- **Código syntax highlighting** para exemplos
+- **Analogias visuais** para facilitar o aprendizado
+
+## 🔧 Funcionalidades Implementadas
+
+- ✅ Navegação entre seções com React Router
+- ✅ Layout responsivo e acessível
+- ✅ Exemplos interativos de componentes
+- ✅ Demonstrações de estado e eventos
+- ✅ Simulação do Virtual DOM
+- ✅ Visualização do algoritmo de Reconciliation
+- ✅ Seção completa sobre React Fiber com demonstrações interativas
+- 🚧 Seção de Hooks (temporariamente em desenvolvimento)
+
+## 📄 Licença
+
+Este projeto foi desenvolvido para fins educacionais.
+
+## 🤝 Contribuições
+
+Este é um projeto educacional. Sugestões e melhorias são sempre bem-vindas!
+
+---
+
+**Desenvolvido com ❤️ para ensinar React de forma clara e prática**
