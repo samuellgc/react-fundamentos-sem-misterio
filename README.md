@@ -24,51 +24,38 @@ Este workshop foi desenvolvido para apresentar os conceitos fundamentais do Reac
 - **Lucide React** - Ícones
 - **Framer Motion** - Animações
 
-## 📁 Estrutura do Projeto
-
-```
-src/
-├── components/
-│   ├── ui/              # Componentes shadcn/ui
-│   └── Layout.jsx       # Layout principal com navegação
-├── pages/
-│   ├── Home.jsx         # Página inicial
-│   ├── Componentizacao.jsx
-│   ├── EstadoEventos.jsx
-│   ├── VirtualDOM.jsx
-│   ├── Reconciliation.jsx
-│   └── Hooks.jsx        # (Em manutenção)
-├── App.jsx              # Configuração de rotas
-└── main.jsx             # Ponto de entrada
-```
-
 ## 🎓 Conteúdo do Workshop
 
 ### 1. 🧩 Componentização
+
 - O que são componentes
 - Props e reutilização
 - Estado local
 - Boas práticas
 
 ### 2. ⚡ Estado & Eventos
+
 - useState Hook
 - Manipulação de eventos
 - Formulários controlados
 - useEffect para efeitos colaterais
 
 ### 3. 👁️ Virtual DOM
+
 - Conceito e funcionamento
 - Comparação DOM manual vs React
 - Algoritmo de Diff
 - Otimizações de performance
 
 ### 4. 🔄 Reconciliation
+
 - Como o React decide o que atualizar
 - Importância das keys
 - Demonstrações práticas
 - Algoritmo interno
 
 ### 5. 🧵 React Fiber
+
 - Nova arquitetura de reconciliação
 - Renderização interruptível e assíncrona
 - Sistema de prioridades
@@ -76,23 +63,27 @@ src/
 - Demonstrações interativas
 
 ### 6. 🔧 Hooks
-- Página temporária com informações sobre desenvolvimento futuro
-- Conteúdo completo em breve
+
+- Exemplo de como utilizar os hooks
+- Boas práticas
 
 ## 🛠️ Como Executar
 
 ### Pré-requisitos
+
 - Node.js (versão 18 ou superior)
 - npm ou pnpm
 
 ### Instalação e Execução
 
 1. **Clone o projeto** (se aplicável)
+
 ```bash
 git clone <url-do-repositorio>
 ```
 
 2. **Instale as dependências**
+
 ```bash
 npm install
 # ou
@@ -100,6 +91,7 @@ pnpm install
 ```
 
 3. **Execute o servidor de desenvolvimento**
+
 ```bash
 npm run dev
 # ou
@@ -107,6 +99,7 @@ pnpm run dev
 ```
 
 4. **Acesse no navegador**
+
 ```
 http://localhost:5173
 ```
@@ -117,25 +110,6 @@ http://localhost:5173
 - **Demonstrações práticas** organizadas por rotas
 - **Exemplos progressivos** do DOM manual até Virtual DOM
 - **Material completo** para consulta e prática
-
-## 🎯 Público-alvo
-
-- Iniciantes em React que querem aprender de forma clara
-- Desenvolvedores que querem entender como o React funciona
-- Quem quer ir além do "copiar e colar código"
-
-## 🛠️ Pré-requisitos para Aprendizado
-
-- Conhecimentos básicos de JavaScript
-- Fundamentos de HTML/CSS
-- Vontade de aprender! 🚀
-
-## 📝 Scripts Disponíveis
-
-- `npm run dev` - Inicia servidor de desenvolvimento
-- `npm run build` - Gera build de produção
-- `npm run preview` - Visualiza build de produção
-- `npm run lint` - Executa linting do código
 
 ## 🎨 Características do Design
 
@@ -154,7 +128,7 @@ http://localhost:5173
 - ✅ Simulação do Virtual DOM
 - ✅ Visualização do algoritmo de Reconciliation
 - ✅ Seção completa sobre React Fiber com demonstrações interativas
-- 🚧 Seção de Hooks 
+- ✅ Seção de Hooks
 
 ## 📄 Licença
 

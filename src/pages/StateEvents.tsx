@@ -187,7 +187,7 @@ const FormExample = () => {
   );
 };
 
-const EstadoEventos = () => {
+const StateEvents = () => {
   return (
     <div className="space-y-8">
       {/* Header */}
@@ -516,4 +516,4 @@ const handleChange = (e) => {
   );
 };
 
-export default EstadoEventos;
+export default StateEvents;

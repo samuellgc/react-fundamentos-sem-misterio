@@ -1,8 +1,8 @@
 import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
-import Layout from "./layout/AppLayout";
+import Layout from "./layouts/AppLayout";
 import Home from "./pages/Home";
-import Componentizacao from "./pages/Componentizacao";
+import Componentizacao from "./pages/Componentization";
 import VirtualDOM from "./pages/VirtualDom";
 import EstadoEventos from "./pages/StateEvents";
 import Reconciliation from "./pages/Reconciliation";
